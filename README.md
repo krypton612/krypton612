@@ -35,11 +35,11 @@
 ### ⚙️ &nbsp;GitHub Analytics
 
 <span align="center">
- <img src="https://github-streak-stats-ruby.vercel.app/?user=krypton612&theme=merko&hide_border=false&border_radius=4.5&locale=pt&short_numbers=false&mode=daily&disable_animations=false&card_width=466&card_height=194&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak de krypton612"  height="135" loading='lazy'/>
+ <img src="https://streak-stats.demolab.com/?user=krypton612&theme=merko&hide_border=false&border_radius=4.5&locale=pt&short_numbers=false&mode=daily&disable_animations=false&card_width=466&card_height=194&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false" alt="GitHub Streak de krypton612"  height="135" loading='lazy'/>
 </span>
 
 <span align="center">
-  <img src="https://helio-github-stats.vercel.app/api?username=krypton612&custom_title=GitHub%20Stats&theme=merko&hide_border=false&locale=en&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=false&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=short" alt="GitHub Stats"height="135" loading="lazy" />
+  <img src="https://github-stats-extended.vercel.app/api?username=krypton612&custom_title=GitHub%20Stats&theme=merko&hide_border=false&locale=en&border_radius=4.5&card_width=466&hide_title=false&hide_rank=false&rank_icon=default&show_icons=false&include_all_commits=false&line_height=25&text_bold=true&disable_animations=false&number_format=short" alt="GitHub Stats"height="135" loading="lazy" />
 </span>
 
 ---
@@ -47,7 +47,6 @@
 
 ### Spotify Playing 🎧
 
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/11153360645)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31mexvj5kwfue2shhm67jkocvqkq&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
 
 ---
-
